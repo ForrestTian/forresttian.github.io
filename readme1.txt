@@ -10,4 +10,6 @@ git push
 
 git add .
 git commit -m "Update personal website"
-git push
+git pull --rebase origin main
+git push origin main
+
