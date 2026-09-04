@@ -13,17 +13,3 @@ git add .
 git commit -m "Update personal website"
 git pull --rebase origin main
 git push origin main
-
-it status
-git add .
-git commit -m "origin/nbcodev2417v3"
-git pull --rebase origin main
-git push origin main
-
-
-git status
-git add .
-git commit -m "origin/nbcodev2417v4"
-git pull --rebase origin main
-git push origin main
-
