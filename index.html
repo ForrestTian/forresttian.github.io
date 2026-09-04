@@ -5,20 +5,72 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Forrest Tian | GeoAI & GIS Researcher</title>
 <style>
+html {scroll-behavior:smooth; scroll-padding-top:245px;}
 body {font-family: Arial, sans-serif; margin:0; background:#f5f7fa; color:#222;}
+.site-chrome {
+  position:sticky;
+  top:0;
+  z-index:1000;
+  box-shadow:0 5px 16px rgba(15,76,129,.22);
+}
 header {background:#0f4c81; color:white; padding:30px; text-align:center;}
 h1 {margin:0;}
-nav {background:#e9f1f7; padding:12px; text-align:center;}
-nav a {margin:0 15px; text-decoration:none; color:#0f4c81; font-weight:bold;}
+.nav-ribbon {
+  display:flex;
+  justify-content:center;
+  align-items:stretch;
+  overflow-x:auto;
+  background:linear-gradient(90deg,#0b3d68,#16639c);
+  border-top:1px solid rgba(255,255,255,.22);
+  scrollbar-width:thin;
+  scrollbar-color:#8db9dc #0f4c81;
+}
+.nav-ribbon a {
+  position:relative;
+  flex:0 0 auto;
+  min-width:88px;
+  padding:16px 14px 15px;
+  color:#fff;
+  text-align:center;
+  text-decoration:none;
+  font-size:.95rem;
+  font-weight:700;
+  letter-spacing:.01em;
+  border-right:1px solid rgba(255,255,255,.18);
+  transition:background-color .2s ease, transform .2s ease;
+}
+.nav-ribbon a:first-child {border-left:1px solid rgba(255,255,255,.18);}
+.nav-ribbon a::after {
+  content:"";
+  position:absolute;
+  left:16px;
+  right:16px;
+  bottom:8px;
+  height:3px;
+  border-radius:3px;
+  background:#8fd5ff;
+  transform:scaleX(0);
+  transition:transform .2s ease;
+}
+.nav-ribbon a:hover,
+.nav-ribbon a:focus-visible {background:rgba(255,255,255,.14); outline:none;}
+.nav-ribbon a:hover::after,
+.nav-ribbon a:focus-visible::after {transform:scaleX(1);}
 section {padding:30px; max-width:1000px; margin:auto;}
 h2 {color:#0f4c81; border-left:5px solid #0f4c81; padding-left:10px;}
 .card {background:white; padding:20px; margin:15px 0; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.05);} 
 ul {line-height:1.6;}
 .footer {text-align:center; padding:20px; background:#f0f4f8;}
+@media (max-width:760px) {
+  html {scroll-padding-top:232px;}
+  .nav-ribbon {justify-content:flex-start;}
+  .nav-ribbon a {min-width:auto; padding:14px 13px; font-size:.88rem;}
+}
 </style>
 </head>
 <body>
 
+<div class="site-chrome">
 <header>
 <div style="display:flex; align-items:center; justify-content:center; gap:20px;">
   <img src="Shuang Tian.png" alt="Portrait of Forrest Tian" style="width:110px; border-radius:50%; border:3px solid white;">
@@ -33,7 +85,7 @@ ul {line-height:1.6;}
 </header>
 
 
-<nav>
+<nav class="nav-ribbon" aria-label="Profile sections">
 <a href="#about">About</a>
 <a href="#education">Education</a>
 <a href="#research">Research</a>
@@ -44,6 +96,7 @@ ul {line-height:1.6;}
 <a href="#skills">Skills</a>
 <a href="#contact">Contact</a>
 </nav>
+</div>
 
 <section id="about">
 <h2>About Me</h2>
